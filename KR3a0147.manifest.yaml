@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3a0147_001.yaml, hash: 'sha256:8da111870cf52893df8db9ba269b2196be3fcc7ae222abaa8aac7c9282eeb9f9'}
+  - {seq: 1, filename: KR3a0147_001.yaml, hash: 'sha256:55fb2a2ad9e72719a0574dc4eb8f8438aae7cb3f7e3ceecb6608ad3616f5c849'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3a0147_001.markers.yaml, hash: 'sha256:e771f22e6372f584be5c9131eabc1b642c473f84b33ae2a2c7fee32195982919'}
+  - {seq: 1, role: markers, filename: assets/KR3a0147_001.markers.yaml, hash: 'sha256:97327cc7330f57cee3c9b8dcfdae744c8d02cf393efefee7324297af56a8e21f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 裴氏新言
   type: section
   level: 1
-hash: sha256:723dc30a36bcb42a359f3afac6ff04d77b3d2a070eb52edb28f9167fb9822f22
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3183de9fba550a1122ca6aca4765b37dad0f36f3fe0ba8b9d5622b4f6958ff13
