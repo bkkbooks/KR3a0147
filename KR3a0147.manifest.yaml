@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3a0147/v1
 canonical_location: https://kanripo.org/bkk/KR3a0147/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 裴氏新言一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR3a0147_001.yaml, hash: 'sha256:55fb2a2ad9e72719a0574dc4eb8f8438aae7cb3f7e3ceecb6608ad3616f5c849'}
+  - {seq: 1, filename: KR3a0147_001.yaml, hash: 'sha256:8c563225232ab39193ee89472c45ddbcebeee269c26eb46eb9e0cb155f60e407'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR3a0147_001.markers.yaml, hash: 'sha256:97327cc7330f57cee3c9b8dcfdae744c8d02cf393efefee7324297af56a8e21f'}
+  - {seq: 1, role: markers, filename: assets/KR3a0147_001.markers.yaml, hash: 'sha256:5350c79cef4cae81c5d456ef39e583475221d1460c29e28dcc9df5a531806e3d'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 裴氏新言
   type: section
   level: 1
-hash: sha256:3183de9fba550a1122ca6aca4765b37dad0f36f3fe0ba8b9d5622b4f6958ff13
+hash: sha256:5116d90a88e72b189381d2c3046cbf19962ecb075faed6c7d6f7d5b98d52794c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
